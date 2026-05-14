@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/resume-builder/static/css/main.f484651b.css",
+    "main.js": "/resume-builder/static/js/main.6940b529.js",
+    "static/js/453.a8f6f7c8.chunk.js": "/resume-builder/static/js/453.a8f6f7c8.chunk.js",
+    "index.html": "/resume-builder/index.html",
+    "main.f484651b.css.map": "/resume-builder/static/css/main.f484651b.css.map",
+    "main.6940b529.js.map": "/resume-builder/static/js/main.6940b529.js.map",
+    "453.a8f6f7c8.chunk.js.map": "/resume-builder/static/js/453.a8f6f7c8.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f484651b.css",
+    "static/js/main.6940b529.js"
+  ]
+}
